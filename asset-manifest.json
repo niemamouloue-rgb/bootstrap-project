@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/niemamouloue-rgb/my-first-react.git/static/css/main.a9a44919.css",
+    "main.js": "/niemamouloue-rgb/my-first-react.git/static/js/main.0c3a5851.js",
+    "static/js/453.c03c56fe.chunk.js": "/niemamouloue-rgb/my-first-react.git/static/js/453.c03c56fe.chunk.js",
+    "index.html": "/niemamouloue-rgb/my-first-react.git/index.html",
+    "main.a9a44919.css.map": "/niemamouloue-rgb/my-first-react.git/static/css/main.a9a44919.css.map",
+    "main.0c3a5851.js.map": "/niemamouloue-rgb/my-first-react.git/static/js/main.0c3a5851.js.map",
+    "453.c03c56fe.chunk.js.map": "/niemamouloue-rgb/my-first-react.git/static/js/453.c03c56fe.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a9a44919.css",
+    "static/js/main.0c3a5851.js"
+  ]
+}
